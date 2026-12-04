@@ -1,0 +1,1 @@
+{"identifier":"local-view","description":"Eventos locais da janela de inventário","windows":["main"],"permissions":["core:event:allow-listen","core:event:allow-unlisten"]}
